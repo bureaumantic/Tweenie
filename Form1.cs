@@ -73,7 +73,7 @@ namespace Tweenie
             string output = "";
             for (int i = 0; i < numKeyframes; i++)
             {
-                output += arr[i].ToString() + "\r\n";
+                output += Math.Round(arr[i], 3).ToString() + "\r\n";
             }
             Output.Text = output;
 
